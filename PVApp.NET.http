@@ -1,0 +1,6 @@
+@PVApp.NET_HostAddress = http://localhost:5224
+
+GET {{PVApp.NET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
